@@ -1,31 +1,39 @@
-# Kino Netflix Experience
+# Cinema
 
-Tema oscuro premium inspirado en Netflix para teléfono y Android TV.
+**ES** — Tema rojo y negro para Kino, en teléfono y Android TV, inspirado en Netflix: negro profundo, rojo cinematográfico `#E50914`, botones con degradado, brillo rojo suave al enfocar, héroe enmarcado, riel flotante y un logo propio (aro con punto de acento). Proyecto independiente y no oficial, sin relación con Netflix.
 
-## Qué incluye
-- Negro profundo, rojo cinematográfico y texto blanco.
-- Botones principales degradados y brillo moderado.
-- Tarjetas con resplandor discreto al enfocarlas.
-- En TV: héroe enmarcado y riel lateral flotante.
-- En teléfono: botones, tarjetas y progreso adaptados al espacio móvil.
-- Ajustes personalizables de acento, redondeo y escala tipográfica.
+**EN** — A red-and-black Kino theme for phone and Android TV, Netflix-inspired: deep black, cinematic red `#E50914`, gradient buttons, a soft red glow on focus, a framed hero, a floating rail and its own logo (ring with an accent dot). Independent, unofficial project, not affiliated with Netflix.
 
-## Qué edición usar
-- `API26-premium/`: recomendada para Kino 0.9.93. Usa apiVersion 26, disponible desde Kino 0.9.87.
-- `API18-compatible/`: alternativa sin superficies pintadas ni capas avanzadas.
+## Instalar / Install
 
-Instala solo una variante.
+En Kino: **Plugins ▸ Agregar**, escribe / type: `ElCompitaDanny/kino-plugin-theme-cinema`.
+Luego activa el tema en **Ajustes ▸ App ▸ Apariencia**.
 
-## Instalación recomendada
-En Kino: Plugins → Agregar → escribe `usuario/repositorio` cuando publiques la carpeta elegida en un repositorio GitHub propio. Después, activa el tema desde Ajustes → App → Apariencia.
+Requiere Kino 0.9.87 o posterior (`apiVersion` 26); recomendado 0.9.93.
+Requires Kino 0.9.87 or later (`apiVersion` 26); 0.9.93 recommended.
 
-También puedes probar el método de importación que ofrezca tu versión de Kino. Para los archivos de tema apiVersion 26, la documentación oficial indica que los assets se descargan desde el repositorio; este paquete no incluye imagen externa de fondo, por lo que no depende de assets.
+## Personalizable / Adjustable
 
-## Validación
-Desde la carpeta de una variante, con Node 18 o posterior y el SDK oficial:
-`node sdk/validate.mjs .`
+Acento (4 tonos de rojo), redondeo de tarjetas, escala tipográfica y fondo.
 
-El JSON se comprobó sintácticamente al generar este paquete, pero todavía no se ha ejecutado el validador oficial ni se ha instalado en un dispositivo.
+> **Nota sobre el color de acento.** Kino descarta el tema si el acento no tiene contraste suficiente con el texto blanco y vuelve al tema por defecto. Usa rojos con contraste de 4.5:1 o más sobre blanco.
+> *Kino falls back to its default theme when the accent has too little contrast with white text. Keep any accent at 4.5:1 or higher.*
 
-## Límite del tema
-Un tema cambia los tokens y capas que Kino expone; no reconstruye el catálogo ni altera el orden o contenido de las filas. La organización real de la pantalla sigue dependiendo de Kino.
+## Archivos / Files
+
+- `kino-plugin.json`: el tema, como datos (no ejecuta código) / the theme, as data.
+- `plugin.js`: entrada mínima que no hace nada / minimal no-op entry.
+- `icon.png`: icono del plugin / plugin icon.
+
+## Validación / Validation
+
+Con Node 18+ y el [SDK oficial](https://github.com/kinotvapp/kino-plugin-sdk): `node sdk/validate.mjs .`
+Aún pendiente: ejecutar el validador oficial y probar este tema en dispositivo.
+
+## Límite del tema / Scope
+
+Un tema cambia los tokens y capas que Kino expone; no altera el catálogo ni el orden o contenido de las filas.
+
+## Créditos / Credits
+
+Estructura basada en el tema de ejemplo [Crimson](https://github.com/kinotvapp/kino-plugin-theme-crimson), de kinotvapp. El logo vectorial es propio.
