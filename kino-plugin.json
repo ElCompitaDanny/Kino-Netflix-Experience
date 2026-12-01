@@ -1,11 +1,11 @@
 {
   "id": "theme-cinema",
   "name": "Cinema",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
-  "description": "Cinema: tema rediseñado e inspirado en la app de Netflix (negro carbón profundo #0A0A0A, rojo Netflix #E50914, tarjetas oscuras de esquinas sutiles con borde blanco al enfocar y logotipo KINO arqueado con cinta roja). No oficial. / Cinema: redesigned theme inspired by the Netflix app (deep carbon black #0A0A0A, Netflix red #E50914, crisp dark cards with white focus border and arched KINO ribbon logo). Unofficial.",
+  "description": "Cinema: tema negro carbón profundo inspirado en Netflix con rojo #E50914, bordes blanco puro al enfocar y logotipo KINO arqueado estilo CinemaScope. No oficial. / Cinema: deep black theme inspired by Netflix with #E50914 red, white focus rims and CinemaScope KINO logo. Unofficial.",
   "author": "ElCompitaDanny",
   "hosts": [],
   "categories": [
@@ -21,7 +21,7 @@
       "colors": {
         "accent": "#E50914",
         "onAccent": "#FFFFFF",
-        "background": "#0A0A0A",
+        "background": "#050505",
         "surface": "#141414",
         "surfaceHigh": "#232323",
         "textPrimary": "#FFFFFF",
@@ -29,7 +29,7 @@
         "focus": "#FFFFFF",
         "onFocus": "#0A0A0A",
         "outline": "#404040",
-        "railPanel": "#0D0D0D",
+        "railPanel": "#0A0A0A",
         "scrim": "#000000",
         "border": "#2B2B2B",
         "success": "#46D369",
@@ -40,9 +40,9 @@
       "background": {
         "type": "gradient",
         "colors": [
-          "#080808",
-          "#0E0E0E",
-          "#17090B"
+          "#050505",
+          "#0C0C0C",
+          "#180709"
         ],
         "angle": 180
       },
@@ -86,14 +86,6 @@
       "experience": "full",
       "pluginColors": "respect",
       "adjustable": {
-        "colors.accent": {
-          "swatches": [
-            "#E50914",
-            "#D81F26",
-            "#C4161C",
-            "#B20710"
-          ]
-        },
         "shape.cardRadius": {
           "min": 4,
           "max": 16
@@ -252,6 +244,17 @@
               "alpha": 0.45
             }
           },
+          "focus": {
+            "stroke": {
+              "width": 2,
+              "color": "#FFFFFF"
+            },
+            "glow": {
+              "color": "#E50914",
+              "radius": 12,
+              "alpha": 0.32
+            }
+          },
           "hero": {
             "stroke": {
               "width": 1,
@@ -333,25 +336,29 @@
       "logo": {
         "wordmark": {
           "size": [
-            224,
+            220,
             76
           ],
           "paths": [
             {
-              "d": "M 14 14 H 27 V 36 L 44 14 H 58 L 38 39 L 59 60.2 L 45 61.3 L 27 43 V 62.3 L 14 64 Z",
-              "fill": "accent"
+              "d": "M 18.0 15.0 H 31.0 V 37.0 L 47.0 15.0 H 61.0 L 42.0 40.0 L 62.0 63.0 L 47.0 64.3 L 31.0 44.0 V 66.2 L 18.0 68.0 Z M 71.0 15.0 H 84.0 V 61.6 L 71.0 62.3 Z M 95.0 15.0 H 108.0 L 128.0 44.0 V 15.0 H 141.0 V 61.7 L 128.0 61.2 L 108.0 34.0 V 61.0 L 95.0 61.2 Z M 179.0 15.0 C 198.0 15.0 206.0 25.0 206.0 41.0 C 206.0 57.0 198.0 66.9 179.0 64.6 C 160.0 62.8 152.0 57.0 152.0 41.0 C 152.0 25.0 160.0 15.0 179.0 15.0 Z",
+              "fill": "#6E090E"
             },
             {
-              "d": "M 68 14 H 81 V 59.1 L 68 59.8 Z",
-              "fill": "accent"
+              "d": "M 16 12 H 29 V 34 L 45 12 H 59 L 40 37 L 60 60.0 L 45 61.3 L 29 41 V 63.2 L 16 65.0 Z",
+              "fill": "#E50914"
             },
             {
-              "d": "M 92 14 H 105 L 127 42 V 14 H 140 V 58.2 L 127 58.5 L 105 31 V 58.6 L 92 58.8 Z",
-              "fill": "accent"
+              "d": "M 69 12 H 82 V 58.6 L 69 59.3 Z",
+              "fill": "#E50914"
             },
             {
-              "d": "M 181 14 Q 210 14 210 38 Q 210 53 200 62.5 Q 181 59.5 160 60.2 Q 152 52 152 37 Q 152 14 181 14 Z M 181 25 Q 165 25 165 38 Q 165 49 181 49 Q 197 49 197 38 Q 197 25 181 25 Z",
-              "fill": "accent"
+              "d": "M 93 12 H 106 L 126 41 V 12 H 139 V 58.7 L 126 58.2 L 106 31 V 58.0 L 93 58.2 Z",
+              "fill": "#E50914"
+            },
+            {
+              "d": "M 177 12 C 196 12 204 22 204 38 C 204 54 196 63.9 177 61.6 C 158 59.8 150 54 150 38 C 150 22 158 12 177 12 Z M 177 23 C 166 23 163 29 163 38 C 163 47 166 51 177 51 C 188 51 191 47 191 38 C 191 29 188 23 177 23 Z",
+              "fill": "#E50914"
             }
           ]
         },
@@ -362,12 +369,20 @@
           ],
           "paths": [
             {
-              "d": "M 25 32 L 36 26 L 50 58 H 37 Z",
+              "d": "M 14 7 H 26 V 57 H 14 Z",
+              "fill": "#B20710"
+            },
+            {
+              "d": "M 24 33 L 35 27 L 51 57 H 38 Z",
               "fill": "#831010"
             },
             {
-              "d": "M 14 6 H 26 V 58 H 14 Z M 24 31 L 37 6 H 49 L 33 36 Z",
-              "fill": "accent"
+              "d": "M 14 31 L 26 24 V 38 L 14 43 Z",
+              "fill": "#73090E"
+            },
+            {
+              "d": "M 38 7 H 51 L 26 39 L 14 33 Z",
+              "fill": "#E50914"
             }
           ]
         }
