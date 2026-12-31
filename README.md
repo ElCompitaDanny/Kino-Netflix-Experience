@@ -1,4 +1,4 @@
-# Cinema — Tema para Kino TV (`v1.4.0`)
+# Cinema — Tema para Kino TV (`v1.4.1`)
 
 Tema visual negro carbón profundo inspirado en **Netflix** y estética **CinemaScope** diseñado para **Kino TV** en **Móvil** y **Android TV**.
 
@@ -6,11 +6,10 @@ Tema visual negro carbón profundo inspirado en **Netflix** y estética **Cinema
 
 ---
 
-## Novedades en `v1.4.0`
+## Novedades en `v1.4.1`
 
-- **Contraste calibrado:** `colors.accent` ajustado a `#CC0712` (`5.82:1` sobre blanco) y `textSecondary` a `#C8C8CC` (`12.26:1` sobre `#050505`), conservando `#E50914` en enfoque, favoritos, progreso y logotipo.
-- **Marcos y resplandor de sala:** Se reforzó `hero.stroke` (`1.5`, `#69282F`) con resplandor sutil `#E50914` (`alpha: 0.22`) y borde de botón `#FF858C` en base y TV.
-- **Paridad en Móvil y TV:** Se alineó `tv.shape` con `shape` y se añadieron `cardFocus` y `glow` en `navActive` dentro de `phone.surfaces`.
+- **Ajuste móvil a la nueva UI:** `phone.shape.cardRadius` actualizado a `12` y `phone.shape.buttonRadius` a `10` para integrar mejor el póster y los botones con el mini-reproductor flotante y la barra inferior.
+- **Paridad preservada:** Se mantienen `shape.cardRadius: 6`, `tv.shape` sin cambios (`cardRadius: 6`, `heroRadius: 12`), el contraste calibrado (`#CC0712` y `#C8C8CC`) y los bordes/resplandores de `v1.4.0`.
 
 ---
 

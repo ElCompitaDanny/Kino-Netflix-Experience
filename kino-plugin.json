@@ -1,7 +1,7 @@
 {
   "id": "theme-cinema",
   "name": "Cinema",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -320,8 +320,8 @@
       },
       "phone": {
         "shape": {
-          "cardRadius": 8,
-          "buttonRadius": 6
+          "cardRadius": 12,
+          "buttonRadius": 10
         },
         "surfaces": {
           "button": {
@@ -380,16 +380,6 @@
               "alpha": 0.25
             }
           },
-          "progress": {
-            "fill": {
-              "type": "gradient",
-              "colors": [
-                "#FF3B45",
-                "#E50914"
-              ],
-              "angle": 0
-            }
-          },
           "cardFocus": {
             "stroke": {
               "width": 2.5,
@@ -399,6 +389,16 @@
               "color": "#E50914",
               "radius": 14,
               "alpha": 0.36
+            }
+          },
+          "progress": {
+            "fill": {
+              "type": "gradient",
+              "colors": [
+                "#FF3B45",
+                "#E50914"
+              ],
+              "angle": 0
             }
           }
         }
