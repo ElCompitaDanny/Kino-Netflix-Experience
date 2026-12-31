@@ -1,7 +1,7 @@
 {
   "id": "theme-cinema",
   "name": "Cinema",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -57,9 +57,7 @@
         "menuBorder": 1,
         "headerBorder": 1,
         "cardBorder": 1,
-        "panelBorder": 1,
-        "heroRadius": 12,
-        "railItemRadius": 6
+        "panelBorder": 1
       },
       "typography": {
         "scale": 1.0,
@@ -229,9 +227,7 @@
         },
         "shape": {
           "cardRadius": 6,
-          "buttonRadius": 4,
-          "heroRadius": 12,
-          "railItemRadius": 6
+          "buttonRadius": 4
         },
         "surfaces": {
           "button": {
