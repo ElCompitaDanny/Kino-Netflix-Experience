@@ -1,38 +1,24 @@
-# Cinema — Tema para Kino TV (`v1.3.0`)
+# Cinema — Tema para Kino TV (`v1.4.0`)
 
-Tema visual negro carbón profundo inspirado en **Netflix** diseñado para **Kino TV** en **Móvil** y **Android TV**.
+Tema visual negro carbón profundo inspirado en **Netflix** y estética **CinemaScope** diseñado para **Kino TV** en **Móvil** y **Android TV**.
 
 > **Aviso:** Este tema es una creación independiente inspirada en la estética de Netflix. No es un producto oficial ni está afiliado a Netflix, Inc.
 
 ---
 
-## Características principales
+## Novedades en `v1.4.0`
 
-- **Paleta Negro Carbón OLED & Rojo Carmesí:** Fondo degradado negro profundo con matiz carmesí (`#050505` → `#0C0C0C` → `#180709`), tarjetas grafito oscuro (`#141414` / `#232323`) y acento rojo emblemático (`#E50914`).
-- **Logotipo `KINO` arqueado estilo CinemaScope & cinta `K` 3D:** Tipografía `KINO` con curvatura inferior simétrica y sombra profunda (`#6E090E`), acompañada del isotipo de cinta plegada tridimensional (`#B20710` / `#831010` / `#E50914`) para el riel lateral contraído.
-- **Optimizado para Móvil y Android TV (`apiVersion: 26`):** Paridad completa entre `tv.surfaces` y `phone.surfaces`, foco blanco puro (`#FFFFFF`) con resplandor rojo (`#E50914`) y barra de progreso en degradado carmesí.
-- **Personalización segura (`adjustable`):** Incluye variantes de acento rojo/carmesí de alto contraste (`#D40812`, `#B80710`, `#9E060E`, `#C81E2B`), ajuste de radio de tarjetas, escala tipográfica y fondo.
+- **Contraste calibrado:** `colors.accent` ajustado a `#CC0712` (`5.82:1` sobre blanco) y `textSecondary` a `#C8C8CC` (`12.26:1` sobre `#050505`), conservando `#E50914` en enfoque, favoritos, progreso y logotipo.
+- **Marcos y resplandor de sala:** Se reforzó `hero.stroke` (`1.5`, `#69282F`) con resplandor sutil `#E50914` (`alpha: 0.22`) y borde de botón `#FF858C` en base y TV.
+- **Paridad en Móvil y TV:** Se alineó `tv.shape` con `shape` y se añadieron `cardFocus` y `glow` en `navActive` dentro de `phone.surfaces`.
 
 ---
 
 ## Instalación en Kino TV
 
 1. Abre **Kino TV** en tu teléfono o Android TV.
-2. Ve a **Plugins** → **Instalar desde URL / GitHub** (o pega el enlace del manifiesto).
-3. Introduce la URL del repositorio o del archivo `kino-plugin.json`:
-   ```text
-   https://raw.githubusercontent.com/ElCompitaDanny/kino-theme-cinema/main/kino-plugin.json
-   ```
-4. Activa **Cinema** dentro de **Ajustes → Apariencia / Temas**.
-
----
-
-## Archivos del repositorio
-
-- `kino-plugin.json` — Manifiesto completo del tema (`apiVersion: 26`).
-- `plugin.js` — Punto de entrada del plugin.
-- `icon.png` — Ícono del tema en `256×256 px`.
-- `README.md` — Documentación e instrucciones de instalación.
+2. Ve a **Ajustes** → **Plugins** e instala o actualiza desde tu repositorio de GitHub (`topic: kino-plugin`).
+3. Selecciona **Cinema** en la sección de temas.
 
 ---
 
